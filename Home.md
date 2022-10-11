@@ -1,0 +1,11 @@
+Welcome to the Content-Management-System-in-PHP wiki!
+![login-Page](https://user-images.githubusercontent.com/98362008/194977651-51bbc908-39f2-44b0-84fc-73e37a707e8a.png)
+![adminpanel](https://user-images.githubusercontent.com/98362008/194977674-6af7f5dd-6bec-411b-b3d0-5430bc7ba008.png)
+![Dashboard](https://user-images.githubusercontent.com/98362008/194977691-61948af2-287d-4e33-96c6-54994b4ce1cb.png)
+![Posts](https://user-images.githubusercontent.com/98362008/194977709-a7dbe738-1a7c-4186-804f-d2030a9b8ad2.png)
+![eachPost](https://user-images.githubusercontent.com/98362008/194977728-78b964f9-ba50-4468-b611-9bf040cd2c16.png)
+![UpdatePost](https://user-images.githubusercontent.com/98362008/194977749-6bd46e78-783b-4b6c-ab5e-d47bc157769e.png)
+![NewPost](https://user-images.githubusercontent.com/98362008/194977762-e1dfee8e-24a0-439d-a234-5fb7ad6e3c23.png)
+![NewUser](https://user-images.githubusercontent.com/98362008/194977772-fe8374a0-990f-488c-bee3-a851fdeae2ce.png)
+![Registration](https://user-images.githubusercontent.com/98362008/194977779-5dff4f26-d452-4c38-91b4-86694c837b2d.png)
+![API-Quote Generator](https://user-images.githubusercontent.com/98362008/194977797-048fe01a-5dc0-4a52-8cb7-1086b4c83eaf.png)
